@@ -1,0 +1,14 @@
+{
+    "clangd.arguments": [
+        "--query-driver=C:/ESP32/xtensa-esp32-elf/bin/xtensa-esp32-elf-*.exe"
+    ],
+    "files.associations": {
+        "*.cxx": "cpp",
+        "main/**/*.h": "cpp"
+    },
+    "files.exclude": {
+        "**/__pycache__": true,
+        "build": true,
+        "build-probe": true
+    }
+}

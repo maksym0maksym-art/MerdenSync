@@ -1,0 +1,8 @@
+sdk/
+.merden-sdk.tmp/
+.merden-download.zip
+__pycache__/
+esp32-2.0.17.zip
+build/
+build-probe/
+.vscode/c_cpp_properties.json
