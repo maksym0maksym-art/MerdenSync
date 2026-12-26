@@ -7,6 +7,8 @@
 #include "esp_system.h"
 #include "esp_timer.h"
 
+#include "../drivers/bluetooth.h"
+
 using serial::send;
 
 static bool stopped = false;
@@ -88,6 +90,10 @@ static void command(const char* input, bool overflow) {
         );
 
         send(message);
+    }
+    else if (equals(input, "bt-status"))
+    {
+        bluetooth_status();
     }
     else if (*input) {
         send("LOG Unknown command. Type help.\n");
